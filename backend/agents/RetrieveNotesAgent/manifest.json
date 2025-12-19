@@ -1,0 +1,10 @@
+{
+  "agentId": "reor-retrieve-notes",
+  "name": "Reor Retrieve Notes",
+  "version": "1.0.0",
+  "permissions": ["read-files", "index-access"],
+  "complexity": "medium",
+  "description": "Retrieve notes from Reor in a sandboxed environment",
+  "entry": "index.js",
+  "signature": "" 
+}

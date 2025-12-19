@@ -1,0 +1,31 @@
+{
+  "name": "chamera-backend",
+  "version": "1.0.0",
+  "description": "Backend API for Chamera AI Marketplace",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "build-reor": "tsc --project reor/reor/tsconfig.json --outDir dist/reor --skipLibCheck --noEmitOnError false",
+    "dev": "npm run build-reor && nodemon server.js",
+    "test": "jest"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.38.0",
+    "ai": "^5.0.81",
+    "cors": "^2.8.5",
+    "crypto": "^1.0.1",
+    "dotenv": "^16.6.1",
+    "express": "^4.21.2",
+    "express-rate-limit": "^6.10.0",
+    "helmet": "^7.0.0",
+    "ollama-ai-provider": "^1.2.0",
+    "reor": "file:../../reor",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}

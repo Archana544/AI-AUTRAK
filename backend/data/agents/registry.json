@@ -1,0 +1,19 @@
+{
+  "timestamp": 1764198909000,
+  "version": "1.0",
+  "agents": {
+    "reor-retrieve-notes": {
+      "id": "reor-retrieve-notes",
+      "installedAt": 1764198908999,
+      "version": "1.0.0",
+      "permissions": [
+        "read-files",
+        "index-access"
+      ],
+      "complexity": "medium",
+      "lastUsed": null,
+      "usageCount": 0,
+      "installedBy": null
+    }
+  }
+}
