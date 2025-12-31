@@ -1,0 +1,276 @@
+/* Marketplace.css - Updated for dark theme */
+.marketplace-page {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  overflow: hidden;
+  background: #000000;
+  color: #ffffff;
+}
+
+.marketplace-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 20px;
+  background: #000000;
+  border-bottom: 1px solid #333333;
+  flex-shrink: 0;
+}
+
+.header-left {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.back-button {
+  background: #1a1a1a;
+  border: 1px solid #333333;
+  color: #ffffff;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.back-button:hover {
+  background: #333333;
+}
+
+.header-title h1 {
+  margin: 0 0 4px 0;
+  color: #ffffff;
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.header-title p {
+  margin: 0;
+  color: #a0a0a0;
+  font-size: 14px;
+}
+
+.marketplace-content {
+  flex: 1;
+  overflow-y: auto;
+  padding: 20px;
+  background: #000000;
+}
+
+.marketplace-filters {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.search-input {
+  flex: 1;
+  min-width: 200px;
+  padding: 10px 12px;
+  border: 1px solid #333333;
+  border-radius: 6px;
+  font-size: 14px;
+  background: #1a1a1a;
+  color: #ffffff;
+}
+
+.search-input::placeholder {
+  color: #666666;
+}
+
+.marketplace-filters select {
+  padding: 10px 12px;
+  border: 1px solid #333333;
+  border-radius: 6px;
+  background: #1a1a1a;
+  color: #ffffff;
+  font-size: 14px;
+  min-width: 150px;
+}
+
+.agents-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 20px;
+  margin-bottom: 40px;
+}
+
+.agent-card {
+  background: #1a1a1a;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.3);
+  position: relative;
+  transition: transform 0.2s, box-shadow 0.2s;
+  border: 1px solid #333333;
+}
+
+.agent-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.4);
+}
+
+.agent-card.disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.agent-card-header h3 {
+  color: #ffffff;
+  margin: 0 0 8px 0;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.agent-badges {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.agent-version, .agent-category {
+  background: #333333;
+  color: #cccccc;
+  padding: 2px 6px;
+  border-radius: 12px;
+  font-size: 11px;
+  font-weight: 500;
+}
+
+.agent-description {
+  color: #a0a0a0;
+  margin: 12px 0;
+  line-height: 1.4;
+}
+
+.agent-developer {
+  color: #a0a0a0;
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+
+.agent-stats {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 12px;
+  font-size: 14px;
+  color: #cccccc;
+}
+
+.agent-features {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 12px;
+  font-size: 14px;
+  color: #cccccc;
+}
+
+.agent-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin-bottom: 16px;
+}
+
+.agent-tag {
+  background: #333333;
+  color: #a0a0a0;
+  padding: 2px 6px;
+  border-radius: 10px;
+  font-size: 11px;
+}
+
+.agent-tag-more {
+  color: #666666;
+  font-size: 11px;
+  font-style: italic;
+}
+
+.agent-price-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 16px;
+}
+
+.agent-price {
+  font-size: 20px;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.purchase-btn {
+  background: #007bff;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: background 0.2s;
+}
+
+.purchase-btn:hover:not(:disabled) {
+  background: #0056b3;
+}
+
+.purchase-btn.owned {
+  background: #28a745;
+}
+
+.purchase-btn.owned:hover {
+  background: #218838;
+}
+
+.purchase-btn.loading {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.purchase-btn.disabled {
+  background: #333333;
+  color: #666666;
+  cursor: not-allowed;
+}
+
+.owned-badge {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: #28a745;
+  color: white;
+  padding: 4px 8px;
+  border-radius: 12px;
+  font-size: 11px;
+  font-weight: 500;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .marketplace-header {
+    flex-direction: column;
+    gap: 12px;
+  }
+  
+  .header-left {
+    width: 100%;
+  }
+  
+  .marketplace-stats {
+    width: 100%;
+    justify-content: flex-start;
+  }
+  
+  .marketplace-filters {
+    flex-direction: column;
+  }
+  
+  .agents-grid {
+    grid-template-columns: 1fr;
+  }
+}
